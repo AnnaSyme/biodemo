@@ -15,7 +15,7 @@ setup(
     name='biodemo',
     version='0.1.0.0',
     author='Anna Syme',
-    author_email='anna.syme@gmail.com',
+    author_email='AnnaSyme@users.noreply.github.com',
     packages=['biodemo'],
     package_dir={'biodemo': 'biodemo'},
     entry_points={
