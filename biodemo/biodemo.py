@@ -3,7 +3,7 @@ Module      : Main
 Description : The main entry point for the program.
 Copyright   : (c) Anna Syme, 01 Jul 2020 
 License     : MIT 
-Maintainer  : anna.syme@gmail.com 
+Maintainer  : https://github.com/AnnaSyme 
 Portability : POSIX
 
 The program reads one or more input FASTA files. For each file it computes a
